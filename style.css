@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap');
+
+* {
+    color: aliceblue;
+}
+
+:root {
+    --1: #cad2c5;
+    --2: #84a98c;
+    --3: #52796f;
+    --4: #354f52;
+    --5: #2f3e46;
+
+}
+
+html,
+body {
+    overflow: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    height: 120%;
+    margin-bottom: 0;
+}
+
+@font-face {
+    font-family: bold;
+    src: url(./fonnts.com-Aeonik-Bold.ttf);
+}
+
+@font-face {
+    font-family: regular;
+    src: url(./fonnts.com-Aeonik-Regular.ttf);
+}
+
+.main {
+    height: 180vh;
+    width: 130vw;
+    margin: 0;
+    padding: 0px;
+    overflow: hidden;
+    background-color: var(--5);
+    border: 2px;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+
+    font-style: normal;
+
+}
+
+
+
+section.allElem {
+    height: 100%;
+    width: 100%;
+
+    font-family: bold;
+    padding: 40px;
+    padding-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 80px;
+    position: absolute;
+
+}
+
+.elem {
+    background-color: var(--2);
+    border-radius: 20px;
+    font-size: 15px;
+    width: 180px;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+    scale: 1;
+    transition: all ease 1s;
+}
+
+img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+
+
+}
+
+h2 {
+    font-size: 25px;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+
+    font-style: normal;
+    color: #000000;
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+    z-index: 1;
+}
+
+.elem:active {
+    scale: 0.95;
+}
+
+.ind {
+    height: 150vh;
+    width: 100vw;
+    background-color: #52796f;
+    margin: 0px;
+    padding-top: 10px;
+    font-family: bold;
+    font-size: 50px;
+    display: none;
+    position: absolute;
+}
+
+.back {
+    position: absolute;
+    right: 5%;
+    background-color: #cad2c5;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+
+
+}
+
+.to-doPage {
+    height: 50%;
+    width: 93%;
+    margin: 20px 20px 20px 20px;
+    padding: 20px 20px 20px 20px;
+    background-color: var(--2);
+    position: absolute;
+    display: flex;
+    border-radius: 5px;
+    gap: 40px;
+
+}
+
+.addtask {
+    height: 95%;
+    margin-top: auto;
+    width: 30%;
+    border-radius: 15px;
+    background-color: var(--1);
+
+}
+
+.alltask {
+    height: 95%;
+    margin-top: auto;
+    width: 70%;
+    border-radius: 15px;
+    background-color: var(--1);
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+    justify-items: center;
+    align-items: center;
+    padding-top: 30px;
+
+
+}
+
+.addtask .task {
+    height: 40px;
+    width: 85%;
+
+
+    font-size: 20px;
+    border: 3px solid black;
+    border-radius: 5px;
+    color: #2f3e46;
+}
+
+.to-doPage .addtask form {
+
+    padding-left: 10%;
+}
+
+.addtask .details {
+    height: 200px;
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    border: 3px dotted #52796f;
+    margin-top: 20px;
+    color: #2f3e46;
+}
+
+.addtask button {
+    width: 85%;
+    height: 40px;
+    color: #f9f7f7;
+    font-size: 30px;
+    font-family: bold;
+    border-radius: 8px;
+    background-color: #2f3e46;
+    box-shadow: 0px 0px 10px #65896d;
+}
+
+.alltask .task {
+    height: 80px;
+    position: relative;
+    width: 85%;
+    background-color: #354f52;
+    border-radius: 10px;
+
+}
+
+.comp button {
+    right: 5%;
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    color: #000000;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    top: 20%;
+    font-style: bold;
+    font-weight: bold;
+}
+
+.checkbox {
+    scale: 2;
+
+
+}
+
+.imp label {
+    font-size: 14px;
+    color: #000000;
+    padding-top: 5px;
+}
+
+.task h4 {
+    color: white;
+    font-family: bold;
+    font-size: 30px;
+    left: 5%;
+    position: absolute;
+    top: -22%;
+
+}
+
+.task h4 span {
+    font-size: 12px;
+    color: red;
+    background-color: yellow;
+    border-radius: 4px;
+
+}
+
+.task h4 span.true {
+    opacity: 1;
+}
+
+.task h4 span.false {
+    opacity: 0;
+}
+
+
+
+
+
+
